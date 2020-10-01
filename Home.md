@@ -3,10 +3,10 @@
 ### Links to Dev & Prod Deployed Sites:
 
 DEVELOPMENT: 
-[This Is a Web Page](https://justinjackson.ca/words.html)
+[Rackspace Style Guide](https://developer.rackspace.com/docs/style-guide/)
 
 PRODUCTION: 
-[Best Website](https://blog.hubspot.com/marketing/best-website-designs-list)
+[Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/)
 
 ### Nice-to-have Simple diagram of Overall Project Architecture, tech stack:
 
